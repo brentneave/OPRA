@@ -9,7 +9,8 @@
     "build": "deno run --allow-read --allow-write --allow-run tools/dist.ts",
     "build:validate": "deno run --allow-read --allow-write --allow-run tools/dist.ts --validate-only",
     "import": "deno run --allow-all tools/import.ts",
-    "import:dry-run": "deno run --allow-all tools/import.ts --dry-run"
+    "import:dry-run": "deno run --allow-all tools/import.ts --dry-run",
+    "soundsource": "deno run --allow-read --allow-write tools/soundsource.ts"
   },
   "test": {
     "include": ["tests/"]
